@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-5 0 170 200" width="170" height="200" role="img" aria-label="Man waving hello">
+  <style>
+    .a { transform-box: view-box; animation-duration: 6s; animation-iteration-count: infinite; animation-timing-function: ease-in-out; }
+    .uW { transform-origin: 108px 80px; animation-name: uW; }
+    .fW { transform-origin: 108px 110px; animation-name: fW; }
+    .rest { transform-origin: 52px 80px; animation: sway 3s ease-in-out infinite; transform-box: view-box; }
+    .hello { opacity: 0; animation-name: hello; }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4.5s infinite; }
+    @keyframes uW { 0%, 10% { transform: rotate(0deg); } 22%, 78% { transform: rotate(-70deg); } 90%, 100% { transform: rotate(0deg); } }
+    @keyframes fW {
+      0%, 10% { transform: rotate(0deg); }
+      22% { transform: rotate(-100deg); }
+      30% { transform: rotate(-82deg); } 38% { transform: rotate(-118deg); }
+      46% { transform: rotate(-82deg); } 54% { transform: rotate(-118deg); }
+      62% { transform: rotate(-82deg); } 70% { transform: rotate(-118deg); }
+      78% { transform: rotate(-100deg); } 90%, 100% { transform: rotate(0deg); }
+    }
+    @keyframes hello { 0%, 18% { opacity: 0; } 25%, 75% { opacity: 1; } 84%, 100% { opacity: 0; } }
+    @keyframes sway { 0%, 100% { transform: rotate(0deg); } 50% { transform: rotate(3deg); } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+    @media (prefers-reduced-motion: reduce) {
+      .a, .rest, .blink { animation: none; }
+      .uW { transform: rotate(-70deg); } .fW { transform: rotate(-100deg); }
+      .hello { opacity: 1; }
+    }
+  </style>
+
+  <rect x="58" y="138" width="20" height="52" rx="7" fill="#2b3a55"/>
+  <rect x="82" y="138" width="20" height="52" rx="7" fill="#2b3a55"/>
+  <ellipse cx="66" cy="192" rx="13" ry="5" fill="#14232e"/>
+  <ellipse cx="94" cy="192" rx="13" ry="5" fill="#14232e"/>
+
+  <rect x="73" y="60" width="14" height="16" rx="4" fill="#c98f66"/>
+  <path d="M52 78 Q80 66 108 78 L114 144 L46 144 Z" fill="#364fc7"/>
+  <path d="M68 74 Q80 86 92 74" fill="none" stroke="#2b3f9e" stroke-width="3" stroke-linecap="round"/>
+  <line x1="75" y1="84" x2="75" y2="100" stroke="#dfe6ff" stroke-width="1.8" stroke-linecap="round"/>
+  <line x1="85" y1="84" x2="85" y2="100" stroke="#dfe6ff" stroke-width="1.8" stroke-linecap="round"/>
+
+  <circle cx="58" cy="44" r="4.5" fill="#c98f66"/>
+  <circle cx="102" cy="44" r="4.5" fill="#c98f66"/>
+  <circle cx="80" cy="42" r="22" fill="#c98f66"/>
+  <path d="M58 40 Q58 16 80 16 Q102 16 102 40 Q96 28 80 28 Q64 28 58 40 Z" fill="#1d1d1f"/>
+  <g class="blink">
+    <circle cx="71" cy="45" r="2.2" fill="#1d1d1f"/>
+    <circle cx="89" cy="45" r="2.2" fill="#1d1d1f"/>
+  </g>
+  <circle cx="71" cy="45" r="7.5" fill="none" stroke="#14232e" stroke-width="2"/>
+  <circle cx="89" cy="45" r="7.5" fill="none" stroke="#14232e" stroke-width="2"/>
+  <line x1="78.5" y1="45" x2="81.5" y2="45" stroke="#14232e" stroke-width="2"/>
+  <path d="M72 56 Q80 63 88 56" fill="none" stroke="#6b3a24" stroke-width="2.4" stroke-linecap="round"/>
+
+  <g class="rest">
+    <line x1="52" y1="80" x2="50" y2="130" stroke="#364fc7" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="50" cy="137" r="6" fill="#c98f66"/>
+  </g>
+
+  <g class="a uW">
+    <line x1="108" y1="80" x2="108" y2="110" stroke="#364fc7" stroke-width="11" stroke-linecap="round"/>
+    <g class="a fW">
+      <line x1="108" y1="110" x2="108" y2="136" stroke="#364fc7" stroke-width="10" stroke-linecap="round"/>
+      <circle cx="108" cy="142" r="6.5" fill="#c98f66"/>
+    </g>
+  </g>
+
+  <g class="a hello">
+    <rect x="106" y="4" width="54" height="24" rx="12" fill="#3b8fc7"/>
+    <polygon points="112,27 120,27 111,35" fill="#3b8fc7"/>
+    <text x="133" y="20.5" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="600" fill="#ffffff">Hello!</text>
+  </g>
+</svg>
