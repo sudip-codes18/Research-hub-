@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 170 112" width="170" height="112" role="img" aria-label="Friendly mascot peeking over the heading">
+  <style>
+    .bob { animation: bob 3s ease-in-out infinite; }
+    .blink { transform-box: fill-box; transform-origin: center; animation: blink 4s infinite; }
+    @keyframes bob { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-4px); } }
+    @keyframes blink { 0%, 92%, 100% { transform: scaleY(1); } 96% { transform: scaleY(0.1); } }
+    @media (prefers-reduced-motion: reduce) { .bob, .blink { animation: none; } }
+  </style>
+  <g class="bob">
+    <line x1="85" y1="24" x2="85" y2="9" stroke="#1b5e86" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="85" cy="7" r="5" fill="#c98a00"/>
+    <path d="M25 112 V62 Q25 24 85 24 Q145 24 145 62 V112 Z" fill="#1b5e86"/>
+    <g class="blink">
+      <ellipse cx="62" cy="62" rx="11" ry="13" fill="#ffffff"/>
+      <ellipse cx="108" cy="62" rx="11" ry="13" fill="#ffffff"/>
+      <circle cx="64" cy="64" r="5" fill="#14232e"/>
+      <circle cx="110" cy="64" r="5" fill="#14232e"/>
+    </g>
+    <path d="M72 88 Q85 98 98 88" fill="none" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <circle cx="42" cy="108" r="11" fill="#3f86b3"/>
+  <circle cx="128" cy="108" r="11" fill="#3f86b3"/>
+</svg>
