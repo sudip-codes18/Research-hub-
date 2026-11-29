@@ -16,7 +16,7 @@
 
 <br clear="all" />
 
-[YOUR AGE]-year-old web developer from [YOUR CITY, COUNTRY]. I love building clean, working things for the web and I'm working my way toward full-stack.
+18 yrs old web developer from Nepal , itahari .  I love building clean, working things for the web and I'm working my way toward full-stack.
 
 **Now**
 
