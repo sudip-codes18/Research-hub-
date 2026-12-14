@@ -169,15 +169,14 @@ graph TD
 
 ```bash
 # 1️⃣ Clone the repository
-git clone https://github.com/yourusername/research-hub.git
+git clone https://github.com/sudip-codes18/Research-hub-.git
 cd research-hub
 
 # 2️⃣ Install dependencies
 npm install
 
 # 3️⃣ Set up environment variables
-cp .env.example .env
-# Edit .env with your MongoDB URI, JWT secret, etc.
+use .env / .gitignore to save your db password and some important api keys. 
 
 # 4️⃣ Start development servers
 npm run dev
@@ -187,18 +186,7 @@ npm run dev
   <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=2000&pause=500&color=00D4AA&center=true&vCenter=true&width=500&lines=Frontend+→+http://localhost:5173;Backend+→+http://localhost:3000;API+Docs+→+http://localhost:3000/api-docs" alt="Local URLs" />
 </p>
 
-### 🐳 Docker Setup (Production-like)
 
-```bash
-# Build and start all services
-docker-compose up -d --build
-
-# View logs
-docker-compose logs -f
-
-# Stop services
-docker-compose down
-```
 
 ### 🌐 Environment Variables
 
@@ -214,40 +202,80 @@ docker-compose down
 
 ## 📁 Project Structure
 
-```
-research-hub/
-├── 📁 client/                 # React + Vite frontend
-│   ├── 📁 src/
-│   │   ├── 📁 components/     # Reusable UI components
-│   │   ├── 📁 pages/          # Page components
-│   │   ├── 📁 hooks/          # Custom React hooks
-│   │   ├── 📁 context/        # React context providers
-│   │   ├── 📁 services/       # API services
-│   │   ├── 📁 utils/          # Helper functions
-│   │   └── 📁 styles/         # Global styles & Tailwind
-│   └── 📄 package.json
+
+
+for backend ⬇️⬇️
+research-api/
 │
-├── 📁 server/                 # Node.js + Express backend
-│   ├── 📁 src/
-│   │   ├── 📁 controllers/    # Request handlers
-│   │   ├── 📁 models/         # Mongoose models
-│   │   ├── 📁 routes/         # API routes
-│   │   ├── 📁 middleware/     # Custom middleware
-│   │   ├── 📁 services/       # Business logic
-│   │   ├── 📁 utils/          # Helper functions
-│   │   └── 📁 config/         # Configuration files
-│   └── 📄 package.json
+├── config/
+│   └── db.js
 │
-├── 📁 shared/                 # Shared types & utilities
-│   └── 📁 types/              # TypeScript interfaces
+├── controllers/
+│   └── paperController.js
 │
-├── 📄 docker-compose.yml      # Multi-container orchestration
-├── 📄 Dockerfile.client       # Frontend container
-├── 📄 Dockerfile.server       # Backend container
-├── 📄 .env.example            # Environment template
-├── 📄 README.md               # You are here! 👋
-└── 📄 LICENSE                 # MIT License
-```
+├── models/
+│   └── paper.js
+│
+├── routes/
+│   └── paperRoutes.js
+│
+├── middleware/
+│   └── errorMiddleware.js
+│
+├── node_modules/
+│
+├── .env
+├── .gitignore
+├── package.json
+├── package-lock.json
+├── server.js
+└── seed.js
+
+------------------------------------------------------------------------------------------------------------------------------------------------
+
+for frontend ⬇️⬇️
+
+server/
+│
+├── public/
+│
+├── src/
+│   │
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── Navbar.jsx
+│   │   ├── Footer.jsx
+│   │   └── Loader.jsx
+│   │
+│   ├── pages/
+│   │   ├── Home.jsx
+│   │   ├── About.jsx
+│   │   └── Report.jsx
+│   │
+│   ├── services/
+│   │   └── api.js
+│   │
+│   ├── hooks/
+│   │
+│   ├── App.jsx
+│   ├── App.css
+│   ├── index.css
+│   └── main.jsx
+│
+├── .env
+├── .gitignore
+├── .oxlintrc.json
+├── index.html
+├── package.json
+├── package-lock.json
+├── README.md
+└── vite.config.js
+
+
+
+
+
 
 ---
 
@@ -379,182 +407,10 @@ We ❤️ contributions! Research Hub thrives on community input.
 
 ```bash
 # 1️⃣ Fork & clone
-git clone https://github.com/YOUR_USERNAME/research-hub.git
+git clone https://github.com/sudip-codes18/Research-hub-.git
 
 # 2️⃣ Create feature branch
 git checkout -b feat/amazing-feature
 
-# 3️⃣ Make changes (with tests!)
-npm run test
-npm run lint
 
-# 4️⃣ Commit with conventional messages
-git commit -m "feat: add quantum physics topic filter"
 
-# 5️⃣ Push & open PR
-git push origin feat/amazing-feature
-```
-
-### Commit Convention
-
-We use [Conventional Commits](https://www.conventionalcommits.org/):
-
-```
-<type>(<scope>): <description>
-
-[optional body]
-
-[optional footer]
-```
-
-| Type | Emoji | Example |
-|------|-------|---------|
-| `feat` | ✨ | `feat(posts): add markdown support` |
-| `fix` | 🐛 | `fix(auth): handle token expiry` |
-| `docs` | 📝 | `docs: update API reference` |
-| `style` | 💄 | `style: fix button alignment` |
-| `refactor` | ♻️ | `refactor: simplify search logic` |
-| `test` | ✅ | `test: add integration tests` |
-| `chore` | 🔧 | `chore: update dependencies` |
-
----
-
-## 🗺 Roadmap
-
-<div align="center">
-
-### 🎯 Q1 2025
-- [ ] Real-time notifications (WebSockets)
-- [ ] Advanced search filters (date, author, citations)
-- [ ] Export posts as PDF/LaTeX
-- [ ] User profiles with publication history
-
-### 🎯 Q2 2025
-- [ ] Collaborative editing (Google Docs style)
-- [ ] Citation graph visualization
-- [ ] DOI integration for formal papers
-- [ ] Mobile app (React Native)
-
-### 🎯 Q3 2025
-- [ ] AI-powered research recommendations
-- [ ] Peer review workflow
-- [ ] Institution/organization pages
-- [ ] Analytics dashboard for authors
-
-### 🎯 Q4 2025
-- [ ] Federated instances (ActivityPub)
-- [ ] Multi-language support (i18n)
-- [ ] Plugin/extension system
-- [ ] Research grant matching
-
-</div>
-
-<p align="center">
-  <img src="https://github.com/yourusername/research-hub/assets/roadmap.png" alt="Roadmap visualization" width="600" />
-</p>
-
----
-
-## 📊 Project Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=yourusername&repo=research-hub&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="Repo stats" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=yourusername&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
-</p>
-
----
-
-## 🏆 Contributors
-
-<p align="center">
-  <a href="https://github.com/yourusername/research-hub/graphs/contributors">
-    <img src="https://contrib.rocks/image?repo=yourusername/research-hub&max=20&columns=5" alt="Contributors" />
-  </a>
-</p>
-
-<p align="center">
-  <em>Thank you to all amazing contributors! 🙏</em>
-</p>
-
----
-
-## 📄 License
-
-<div align="center">
-
-```
-MIT License
-
-Copyright (c) 2024 Research Hub Contributors
-
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
-
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
-
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
-```
-
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg?style=for-the-badge)](https://opensource.org/licenses/MIT)
-
-</div>
-
----
-
-## 🙏 Acknowledgments
-
-<div align="center">
-
-| Resource | Purpose |
-|----------|---------|
-| [React](https://react.dev/) | UI Framework |
-| [Tailwind CSS](https://tailwindcss.com/) | Styling |
-| [Framer Motion](https://www.framer.com/motion/) | Animations |
-| [MongoDB](https://www.mongodb.com/) | Database |
-| [Express](https://expressjs.com/) | Backend Framework |
-| [Vite](https://vitejs.dev/) | Build Tool |
-| [Heroicons](https://heroicons.com/) | Icons |
-| [Unsplash](https://unsplash.com/) | Demo Images |
-
-</div>
-
----
-
-## 📞 Connect & Support
-
-<p align="center">
-  <a href="https://twitter.com/researchhub"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" alt="Twitter"></a>
-  <a href="https://discord.gg/research-hub"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
-  <a href="https://github.com/yourusername/research-hub/discussions"><img src="https://img.shields.io/badge/GitHub_Discussions-181717?style=for-the-badge&logo=github&logoColor=white" alt="Discussions"></a>
-  <a href="mailto:hello@research-hub.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-</p>
-
----
-
-<div align="center">
-
-### ⭐ Star this repo if you find it useful!
-
-<p>
-  <img src="https://api.star-history.com/svg?repos=yourusername/research-hub&type=Date" alt="Star History Chart" width="500" />
-</p>
-
----
-
-**Made with 🧪 and ❤️ by the Research Hub Community**
-
-<p>
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=18&duration=4000&pause=1000&color=00D4AA&center=true&vCenter=true&width=500&lines=Happy+Researching!+%F0%9F%94%9D;Share+Knowledge.+Inspire+Discovery.+%E2%9C%A8" alt="Final message" />
-</p>
-
-</div>
