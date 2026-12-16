@@ -160,14 +160,10 @@ graph TD
   <img src="https://skillicons.dev/icons?i=nodejs,npm,docker,git&perline=4" alt="Prerequisites" />
 </p>
 
-- **Node.js** ≥ 18.0.0
-- **npm** ≥ 9.0.0 (or pnpm/yarn)
-- **MongoDB** ≥ 6.0 (local or Atlas)
-- **Docker** (optional, for containerized setup)
 
 ### ⚡ Quick Start (Development)
 
-```bash
+```
 # 1️⃣ Clone the repository
 git clone https://github.com/sudip-codes18/Research-hub-.git
 cd research-hub
@@ -236,6 +232,7 @@ research-api/
 
 for frontend ⬇️⬇️
 
+```
 server/
 │
 ├── public/
@@ -272,7 +269,7 @@ server/
 ├── package-lock.json
 ├── README.md
 └── vite.config.js
-
+```
 
 
 
@@ -300,15 +297,6 @@ server/
   <img src="https://github.com/yourusername/research-hub/assets/animations.gif" alt="UI Animations" width="700" />
 </p>
 
-### 🎨 Design System
-
-- **Colors**: Tailwind's curated palette with custom science-themed accents
-- **Typography**: Inter for UI, JetBrains Mono for code, Crimson Pro for reading
-- **Spacing**: 4px base unit, consistent scale
-- **Border Radius**: 8px default, 16px for cards, full for pills
-- **Shadows**: Layered elevation system (3 levels)
-
----
 
 ## 📡 API Reference
 
@@ -346,72 +334,11 @@ server/
 ```bash
 curl -X GET "https://api.research-hub.com/api/posts?topic=physics&page=1&limit=10&sort=trending" \
   -H "Accept: application/json"
-```
-
-### Example Response
-
-```json
-{
-  "success": true,
-  "data": [
-    {
-      "id": "64f8a1b2c3d4e5f6a7b8c9d0",
-      "title": "Quantum Entanglement in Photonic Systems",
-      "abstract": "We demonstrate...",
-      "topic": "physics",
-      "tags": ["quantum", "photonics", "entanglement"],
-      "author": {
-        "name": "Dr. Sarah Chen",
-        "avatar": "https://..."
-      },
-      "stats": {
-        "views": 1247,
-        "likes": 89,
-        "comments": 23
-      },
-      "createdAt": "2024-01-15T10:30:00Z"
-    }
-  ],
-  "pagination": {
-    "page": 1,
-    "limit": 10,
-    "total": 156,
-    "pages": 16
-  }
-}
-```
-
-</details>
-
----
 
 ## 🤝 Contributing
 
 We ❤️ contributions! Research Hub thrives on community input.
 
 ### Ways to Contribute
-
-<div align="center">
-
-| Type | Description | Difficulty |
-|------|-------------|------------|
-| 🐛 **Bug Reports** | Found something broken? | Easy |
-| 💡 **Feature Requests** | Have an idea? | Easy |
-| 📝 **Documentation** | Improve docs & guides | Easy |
-| 🎨 **UI/UX** | Design improvements | Medium |
-| 🔧 **Code** | Fix bugs, add features | Medium-Hard |
-| 🌐 **Translations** | Add language support | Medium |
-
-</div>
-
-### Development Workflow
-
-```bash
-# 1️⃣ Fork & clone
-git clone https://github.com/sudip-codes18/Research-hub-.git
-
-# 2️⃣ Create feature branch
-git checkout -b feat/amazing-feature
-
 
 
