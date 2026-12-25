@@ -1,36 +1,46 @@
-# 🔬 Research Hub
+<!-- Animated Header Banner -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:6C5CE7,100:00D4AA&height=210&section=header&text=Research%20Hub&fontSize=55&fontColor=FFFFFF&animation=fadeIn&fontAlignY=38&desc=Collaborative%20Scientific%20Knowledge%20Exchange&descAlignY=58&descSize=18" width="100%" alt="Research Hub Banner" />
+</div>
 
-> **A collaborative platform for sharing scientific research — no login required, just pure knowledge exchange.**
-
+<!-- Animated Typing SVG -->
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=600&lines=Physics+%F0%9F%94%96;Chemistry+%F0%9F%9B%93;Biology+%F0%9F%8E%83;Computer+Science+%F0%9F%92%BB;Mathematics+%E2%88%9A;All+Sciences+Welcome!+%F0%9F%8C%8F" alt="Animated typing SVG showing research categories" />
+  <a href="https://github.com/sudip-codes18/Research-hub-">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00D4AA&center=true&vCenter=true&width=680&lines=Physics+%E2%9A%9B%EF%B8%8F+%7C+Chemistry+%F0%9F%A7%AA+%7C+Biology+%F0%9F%A7%AC;Computer+Science+%F0%9F%92%BB+%7C+Mathematics+%F0%9F%93%90;No+Login+Required+%E2%80%94+Pure+Knowledge;All+Sciences+Welcome!+%F0%9F%8C%8D" alt="Animated typing SVG showing research categories" />
+  </a>
 </p>
 
+<!-- Repository Stat Badges -->
 <p align="center">
-  <a href="https://github.com/yourusername/research-hub/stargazers"><img src="https://img.shields.io/github/stars/yourusername/research-hub?style=for-the-badge&logo=star&logoColor=white&color=00D4AA" alt="Stars"></a>
-  <a href="https://github.com/yourusername/research-hub/network/members"><img src="https://img.shields.io/github/forks/yourusername/research-hub?style=for-the-badge&logo=git&logoColor=white&color=6C5CE7" alt="Forks"></a>
-  <a href="https://github.com/yourusername/research-hub/issues"><img src="https://img.shields.io/github/issues/yourusername/research-hub?style=for-the-badge&logo=github&logoColor=white&color=E17055" alt="Issues"></a>
-  <a href="https://github.com/yourusername/research-hub/blob/main/LICENSE"><img src="https://img.shields.io/github/license/yourusername/research-hub?style=for-the-badge&logo=opensource&logoColor=white&color=00B894" alt="License"></a>
-  <a href="https://github.com/yourusername/research-hub/commits/main"><img src="https://img.shields.io/github/last-commit/yourusername/research-hub?style=for-the-badge&logo=github&logoColor=white&color=74B9FF" alt="Last Commit"></a>
+  <a href="https://github.com/sudip-codes18/Research-hub-/stargazers"><img src="https://img.shields.io/github/stars/sudip-codes18/Research-hub-?style=for-the-badge&logo=star&logoColor=white&color=00D4AA" alt="Stars"></a>
+  <a href="https://github.com/sudip-codes18/Research-hub-/network/members"><img src="https://img.shields.io/github/forks/sudip-codes18/Research-hub-?style=for-the-badge&logo=git&logoColor=white&color=6C5CE7" alt="Forks"></a>
+  <a href="https://github.com/sudip-codes18/Research-hub-/issues"><img src="https://img.shields.io/github/issues/sudip-codes18/Research-hub-?style=for-the-badge&logo=github&logoColor=white&color=E17055" alt="Issues"></a>
+  <a href="https://github.com/sudip-codes18/Research-hub-/blob/main/LICENSE"><img src="https://img.shields.io/github/license/sudip-codes18/Research-hub-?style=for-the-badge&logo=opensource&logoColor=white&color=00B894" alt="License"></a>
+  <a href="https://github.com/sudip-codes18/Research-hub-/commits/main"><img src="https://img.shields.io/github/last-commit/sudip-codes18/Research-hub-?style=for-the-badge&logo=github&logoColor=white&color=74B9FF" alt="Last Commit"></a>
 </p>
 
+<!-- Quick Navigation Badges -->
 <p align="center">
-  <a href="#-demo"><img src="https://img.shields.io/badge/🎥_Live_Demo-00D4AA?style=for-the-badge" alt="Live Demo"></a>
+  <a href="#-about--demo"><img src="https://img.shields.io/badge/🎥_Live_Demo-00D4AA?style=for-the-badge" alt="Live Demo"></a>
   <a href="#-features"><img src="https://img.shields.io/badge/✨_Features-6C5CE7?style=for-the-badge" alt="Features"></a>
   <a href="#-tech-stack"><img src="https://img.shields.io/badge/🛠_Tech_Stack-FD79A8?style=for-the-badge" alt="Tech Stack"></a>
   <a href="#-getting-started"><img src="https://img.shields.io/badge/🚀_Getting_Started-00B894?style=for-the-badge" alt="Getting Started"></a>
   <a href="#-contributing"><img src="https://img.shields.io/badge/🤝_Contributing-E17055?style=for-the-badge" alt="Contributing"></a>
 </p>
 
----
+<!-- Animated Rainbow Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
-## 🎬 Demo
+## 🔬 About & Demo
 
-<p align="center">
-  <img src="https://github.com/yourusername/research-hub/assets/demo.gif" alt="Research Hub Demo" width="800" />
+> **A collaborative platform for sharing scientific research — no login required, just pure knowledge exchange.**
+
+<div align="center">
+  <!-- Animated Researcher Coding / Studying Illustration -->
+  <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="420" alt="Researcher analyzing data animation" />
   <br />
-  <em>Watch Research Hub in action — seamless posting, browsing, and discovery</em>
-</p>
+  <sub><em>Research Hub in action — seamless posting, browsing, and scientific discovery</em></sub>
+</div>
 
 <details>
 <summary><b>📸 Screenshots (Click to expand)</b></summary>
@@ -42,15 +52,16 @@
     <td align="center"><b>🔍 Browse Topics</b></td>
   </tr>
   <tr>
-    <td><img src="https://github.com/yourusername/research-hub/assets/home.png" width="280" /></td>
-    <td><img src="https://github.com/yourusername/research-hub/assets/create.png" width="280" /></td>
-    <td><img src="https://github.com/yourusername/research-hub/assets/browse.png" width="280" /></td>
+    <td><img src="https://github.com/sudip-codes18/Research-hub-/assets/home.png" width="280" alt="Home Feed" /></td>
+    <td><img src="https://github.com/sudip-codes18/Research-hub-/assets/create.png" width="280" alt="Create Post" /></td>
+    <td><img src="https://github.com/sudip-codes18/Research-hub-/assets/browse.png" width="280" alt="Browse Topics" /></td>
   </tr>
 </table>
 
 </details>
 
----
+<!-- Animated Divider -->
+<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="100%" alt="Animated Divider" />
 
 ## ✨ Features
 
@@ -71,17 +82,12 @@
 
 ### 🎯 Core Philosophy
 
-> **Knowledge should be free, accessible, and frictionless.**
-
-Research Hub removes the gatekeepers. No institutional email. No approval process. No paywalls. Just researchers, students, and curious minds sharing what they know.
+> **Knowledge should be free, accessible, and frictionless.**  
+> Research Hub removes the gatekeepers. No institutional email. No approval process. No paywalls. Just researchers, students, and curious minds sharing what they know.
 
 ---
 
 ## 🌈 Research Categories
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=physics,chemistry,biology,python,javascript,typescript,react,nodejs,mongodb,docker,github,git,vscode&perline=7" alt="Tech stack icons" />
-</p>
 
 <div align="center">
 
@@ -117,228 +123,3 @@ graph TD
     style G fill:#A29BFE,color:#fff
     style H fill:#E17055,color:#fff
     style I fill:#81ECEC,color:#fff
-```
-
-</div>
-
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=react,typescript,tailwind,nodejs,express,mongodb,redis,docker,githubactions,vercel,vscode,git&perline=7" alt="Tech stack" />
-</p>
-
-<div align="center">
-
-### Frontend
-![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-5-646CFF?style=for-the-badge&logo=vite&logoColor=white)
-
-### Backend
-![Node.js](https://img.shields.io/badge/Node.js-20-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-4-000000?style=for-the-badge&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-7-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-7-DC382D?style=for-the-badge&logo=redis&logoColor=white)
-
-### DevOps
-![Docker](https://img.shields.io/badge/Docker-24-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
----
-
-## 🚀 Getting Started
-
-### Prerequisites
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,npm,docker,git&perline=4" alt="Prerequisites" />
-</p>
-
-
-### ⚡ Quick Start (Development)
-
-```
-# 1️⃣ Clone the repository
-git clone https://github.com/sudip-codes18/Research-hub-.git
-cd research-hub
-
-# 2️⃣ Install dependencies
-npm install
-
-# 3️⃣ Set up environment variables
-use .env / .gitignore to save your db password and some important api keys. 
-
-# 4️⃣ Start development servers
-npm run dev
-```
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=500&size=16&duration=2000&pause=500&color=00D4AA&center=true&vCenter=true&width=500&lines=Frontend+→+http://localhost:5173;Backend+→+http://localhost:3000;API+Docs+→+http://localhost:3000/api-docs" alt="Local URLs" />
-</p>
-
-
-
-### 🌐 Environment Variables
-
-| Variable | Description | Required | Default |
-|----------|-------------|----------|---------|
-| `MONGODB_URI` | MongoDB connection string | ✅ Yes | - |
-| `JWT_SECRET` | Secret for token signing | ✅ Yes | - |
-| `PORT` | Backend server port | ❌ No | 3000 |
-| `FRONTEND_URL` | CORS origin for frontend | ❌ No | http://localhost:5173 |
-| `REDIS_URL` | Redis for caching/sessions | ❌ No | redis://localhost:6379 |
-
----
-
-## 📁 Project Structure
-
-
-```
-for backend ⬇️⬇️
-research-api/
-│
-├── config/
-│   └── db.js
-│
-├── controllers/
-│   └── paperController.js
-│
-├── models/
-│   └── paper.js
-│
-├── routes/
-│   └── paperRoutes.js
-│
-├── middleware/
-│   └── errorMiddleware.js
-│
-├── node_modules/
-│
-├── .env
-├── .gitignore
-├── package.json
-├── package-lock.json
-├── server.js
-└── seed.js
-```
-
-------------------------------------------------------------------------------------------------------------------------------------------------
-
-for frontend ⬇️⬇️
-
-```
-server/
-│
-├── public/
-│
-├── src/
-│   │
-│   ├── assets/
-│   │
-│   ├── components/
-│   │   ├── Navbar.jsx
-│   │   ├── Footer.jsx
-│   │   └── Loader.jsx
-│   │
-│   ├── pages/
-│   │   ├── Home.jsx
-│   │   ├── About.jsx
-│   │   └── Report.jsx
-│   │
-│   ├── services/
-│   │   └── api.js
-│   │
-│   ├── hooks/
-│   │
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
-│
-├── .env
-├── .gitignore
-├── .oxlintrc.json
-├── index.html
-├── package.json
-├── package-lock.json
-├── README.md
-└── vite.config.js
-```
-
-
-
-
-
----
-
-## 🎨 UI/UX Highlights
-
-<div align="center">
-
-### 🌊 Smooth Animations
-
-| Animation | Purpose | Implementation |
-|-----------|---------|----------------|
-| **Page Transitions** | Seamless navigation | Framer Motion |
-| **Card Hover Effects** | Delightful interactions | CSS + Tailwind |
-| **Loading Skeletons** | Perceived performance | Custom components |
-| **Toast Notifications** | Non-intrusive feedback | React Hot Toast |
-| **Modal Entrances** | Focus management | Headless UI |
-
-</div>
-
-<p align="center">
-  <img src="https://github.com/yourusername/research-hub/assets/animations.gif" alt="UI Animations" width="700" />
-</p>
-
-
-## 📡 API Reference
-
-<details>
-<summary><b>🔗 Click to expand API endpoints</b></summary>
-
-### Posts
-
-| Method | Endpoint | Description | Auth |
-|--------|----------|-------------|------|
-| `GET` | `/api/posts` | List all posts (paginated, filterable) | ❌ |
-| `GET` | `/api/posts/:id` | Get single post with comments | ❌ |
-| `POST` | `/api/posts` | Create new research post | ✅ |
-| `PATCH` | `/api/posts/:id` | Update own post | ✅ |
-| `DELETE` | `/api/posts/:id` | Delete own post | ✅ |
-| `POST` | `/api/posts/:id/like` | Like/unlike a post | ✅ |
-
-### Topics
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| `GET` | `/api/topics` | List all research topics |
-| `GET` | `/api/topics/:slug` | Get posts by topic |
-| `GET` | `/api/topics/trending` | Get trending topics |
-
-### Search
-
-| Method | Endpoint | Description |
-|--------|----------|-------------|
-| `GET` | `/api/search` | Full-text search across posts |
-| `GET` | `/api/search/suggestions` | Autocomplete suggestions |
-
-### Example Request
-
-```bash
-curl -X GET "https://api.research-hub.com/api/posts?topic=physics&page=1&limit=10&sort=trending" \
-  -H "Accept: application/json"
-
-## 🤝 Contributing
-
-We ❤️ contributions! Research Hub thrives on community input.
-
-### Ways to Contribute
-
-
